@@ -1,6 +1,5 @@
 {
   "name": "warmr",
-  "displayName": "Warmr",
   "version": "1.0.0",
   "description": "Plan, approve and publish posts on Instagram, TikTok, LinkedIn and YouTube through your Warmr account. Nothing is scheduled without your confirmation.",
   "author": {
@@ -18,9 +17,5 @@
     "scheduling",
     "marketing"
   ],
-  "documentationUrl": "https://warmr.pt-pro.ch/en/ai-assistant",
-  "supportUrl": "https://warmr.pt-pro.ch/en/support",
-  "privacyPolicyUrl": "https://warmr.pt-pro.ch/en/privacy",
-  "termsOfServiceUrl": "https://warmr.pt-pro.ch/en/terms",
   "repository": "https://github.com/krug-mikhail/warmr-mcp"
 }
