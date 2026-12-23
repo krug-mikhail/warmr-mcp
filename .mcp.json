@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "warmr": { "type": "http", "url": "https://warmr.pt-pro.ch/app/mcp" }
+  }
+}

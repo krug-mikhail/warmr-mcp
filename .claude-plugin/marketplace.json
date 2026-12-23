@@ -1,0 +1,12 @@
+{
+  "name": "warmr",
+  "description": "Warmr for Claude Code",
+  "owner": { "name": "Pro Digital Services Sàrl", "email": "info@pt-pro.ch" },
+  "plugins": [
+    {
+      "name": "warmr",
+      "source": "./",
+      "description": "Plan, approve and publish posts on Instagram, TikTok, LinkedIn and YouTube through your Warmr account."
+    }
+  ]
+}
