@@ -6,7 +6,7 @@ Plan, approve and publish posts on Instagram, TikTok, LinkedIn and YouTube from 
 
 ## Install
 
-You need a Warmr account. The [free plan](https://warmr.pt-pro.ch/en/pricing) covers 4 posts a month per network and includes the assistant connection. Paid plans start at CHF 19 a month, excluding VAT.
+You need a Warmr account. The [free plan](https://warmr.pt-pro.ch/en/pricing) covers 12 posts a month per network and includes the assistant connection. Paid plans start at CHF 19 a month, excluding VAT.
 
 **Gemini CLI**
 
