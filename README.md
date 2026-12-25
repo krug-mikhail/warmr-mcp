@@ -1,6 +1,6 @@
 # Warmr for AI assistants
 
-Plan, approve and publish posts on Instagram, TikTok, LinkedIn and YouTube from Claude Code, Gemini CLI, Cursor or any assistant that supports remote MCP servers.
+Plan, schedule and publish posts on Instagram, TikTok, LinkedIn and YouTube from Claude Code, Gemini CLI, Cursor or any assistant that supports remote MCP servers.
 
 [Warmr](https://warmr.pt-pro.ch/en/) is a social media scheduler made in Lausanne, Switzerland. It publishes through the official APIs of each network, at the planned time, even when your computer is off. This repository holds the connection settings and two short skills. The server is hosted, so there is nothing to run.
 
