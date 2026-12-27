@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "warmr",
+  "version": "1.0.0",
+  "description": "Plan, schedule and publish posts on Instagram, TikTok, LinkedIn and YouTube Shorts through your Warmr account. Nothing is scheduled without your confirmation.",
+  "author": {
+    "name": "PT-PRO (Pro Digital Services Sàrl)",
+    "url": "https://warmr.pt-pro.ch/en/"
+  },
+  "homepage": "https://warmr.pt-pro.ch/en/ai-assistant",
+  "repository": "https://github.com/krug-mikhail/warmr-mcp",
+  "keywords": [
+    "social-media",
+    "scheduler",
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "youtube-shorts",
+    "content-calendar",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "warmr": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
