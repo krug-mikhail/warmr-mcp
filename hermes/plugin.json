@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "warmr",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan, schedule and publish posts on Instagram, TikTok, LinkedIn and YouTube Shorts through your Warmr account. Nothing is scheduled without your confirmation.",
   "author": {
     "name": "PT-PRO (Pro Digital Services Sàrl)",

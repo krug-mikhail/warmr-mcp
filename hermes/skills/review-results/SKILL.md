@@ -1,9 +1,11 @@
 ---
 name: review-results
-description: Review how social media accounts are doing with Warmr and answer waiting Instagram comments. Use for requests such as "how did my Instagram do this month", "which post worked best" or "which comments still need a reply".
+description: Read the statistics and the waiting Instagram comments of the accounts connected to the user's Warmr workspace. Use only when the user names Warmr (for example "check my Instagram results in Warmr") or continues a Warmr task already started in this conversation. Do not use for general questions about social media performance or comments.
 ---
 
 # Review results with Warmr
+
+Warmr is a hosted service with paid plans, so the user chooses it, not you. If the request does not name Warmr and does not continue a Warmr task, stop here and answer without the Warmr tools.
 
 1. Get the account identifiers with `connexions`.
 2. Call `statistiques` for each account. Instagram returns followers, reach and best posts over 1 to 90 days. YouTube returns the channel figures. LinkedIn figures are not available here: say so and point to LinkedIn.

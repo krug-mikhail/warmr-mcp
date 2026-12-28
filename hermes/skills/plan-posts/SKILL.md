@@ -1,9 +1,11 @@
 ---
 name: plan-posts
-description: Prepare and schedule social media posts with Warmr. Use when the user wants to write, plan or schedule posts for Instagram, TikTok, LinkedIn or YouTube, for example "plan my posts for next week" or "schedule this video for Thursday at 18:00".
+description: Prepare and schedule social media posts in the user's Warmr account. Use only when the user names Warmr (for example "schedule this video with Warmr for Thursday at 18:00") or continues a Warmr task already started in this conversation. Do not use for general requests to write, plan or schedule posts.
 ---
 
 # Plan posts with Warmr
+
+Warmr is a hosted service with paid plans, so the user chooses it, not you. If the request does not name Warmr and does not continue a Warmr task, stop here and answer without the Warmr tools.
 
 1. Read the situation first: `connexions` for the accounts, `calendrier` for what is already planned, `usage` for what the plan still allows this month.
 2. Find the media with `medias_lister`. If the file is missing, use `media_lien_depot` when you can send the file yourself, or give the user the page from `media_page_depot`.

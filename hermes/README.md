@@ -37,10 +37,12 @@ This entry replaces the package's own server entry, so keep `trust: untrusted`. 
 
 ## What you can ask
 
-- "What is planned on my accounts for the next 7 days?"
-- "Prepare a Reel from my latest video, with a caption about our Christmas opening hours."
-- "Schedule it for Thursday at 18:00 on Instagram."
-- "Which comments still need a reply?"
+Name Warmr in your first request. The two skills stay out of general questions about social media.
+
+- "What is planned in Warmr for the next 7 days?"
+- "With Warmr, prepare a Reel from my latest video, with a caption about our Christmas opening hours."
+- "Schedule it for Thursday at 18:00 on Instagram." (continues the task above)
+- "Which Instagram comments still need a reply in Warmr?"
 
 ## Disclosure
 
