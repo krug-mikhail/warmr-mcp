@@ -5,11 +5,11 @@ description: Prepare and schedule social media posts with Warmr. Use when the us
 
 # Plan posts with Warmr
 
-1. Read the situation first: `connexions` for the accounts, `calendrier` for what is already planned, `usage` for what the plan still allows this month.
-2. Find the media with `medias_lister`. If the file is missing, use `media_lien_depot` when you can send the file yourself, or give the user the page from `media_page_depot`.
+1. Read the situation first: `list_connected_accounts` for the accounts, `get_calendar` for what is already planned, `get_usage` for what the plan still allows this month.
+2. Find the media with `list_media`. If the file is missing, use `create_upload_link` when you can send the file yourself, or give the user the page from `create_upload_page`.
 3. Write the caption in the language of the account. Use only facts the user gave you or that you read in their account. Leave hashtags out unless the user asks for them.
-4. Create the draft with `contenu_creer`, then send it for approval with `contenu_soumettre`. If the workspace requires approval, an owner approves the post in Warmr. No tool can do it for them.
-5. Before `programmer`, show the exact post, account, date and time, and wait for a clear yes. Then call it with `confirm: true` and the same details. The same rule applies to `reprogrammer`.
+4. Create the draft with `create_draft_post`, then send it for approval with `submit_post_for_approval`. If the workspace requires approval, an owner approves the post in Warmr. No tool can do it for them.
+5. Before `schedule_post`, show the exact post, account, date and time, and wait for a clear yes. Then call it with `confirm: true` and the same details. The same rule applies to `reschedule_post`.
 
 Good to know:
 - YouTube takes Shorts only: a vertical video of 3 minutes at most.

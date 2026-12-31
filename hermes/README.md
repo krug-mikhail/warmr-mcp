@@ -51,7 +51,7 @@ Name Warmr in your first request. The two skills stay out of general questions a
 - **Sign-in.** Hermes stores the token. You connect each social network inside Warmr, on that network's own sign-in screen. The agent never sees those sign-ins.
 - **What it can publish.** Posts on the accounts you connected, and public replies to Instagram comments. The server refuses to schedule a post, change its time or send a reply until the call carries your confirmation.
 - **After you schedule.** A scheduled post goes out from Warmr's servers even if Hermes is closed. Cancel it in Warmr or ask the agent to cancel it.
-- **Uploads.** `media_lien_depot` returns a link that works once, for 15 minutes. The agent can send a file there with `curl`.
+- **Uploads.** `create_upload_link` returns a link that works once, for 15 minutes. The agent can send a file there with `curl`.
 - **Not pinned.** The tools are served by the remote server and are not covered by the commit pinned in the Hermes catalog. Their names are in French.
 - **Source.** The server is a proprietary service. This repository holds its connection settings and the skills.
 
