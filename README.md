@@ -54,6 +54,16 @@ On first use, your browser opens Warmr. Sign in and allow the connection. No API
 
 Every call is limited to the workspace you sign in to. Hosting runs on Cloudflare. The [privacy page](https://warmr.pt-pro.ch/en/privacy) lists every provider.
 
+## When something does not work
+
+Each page lists the exact messages, their causes and the fix. They apply to any scheduling tool, not only Warmr.
+
+- [Instagram won't connect](https://warmr.pt-pro.ch/en/instagram-not-connecting)
+- [A scheduled Instagram post was not published](https://warmr.pt-pro.ch/en/scheduled-instagram-post-not-published)
+- [Instagram says "Try again later"](https://warmr.pt-pro.ch/en/instagram-try-again-later)
+- [A scheduled LinkedIn post was not published](https://warmr.pt-pro.ch/en/scheduled-linkedin-post-not-published)
+- [What Instagram allows you to automate](https://warmr.pt-pro.ch/en/instagram-automation-rules)
+
 ## Help
 
 [Support](https://warmr.pt-pro.ch/en/support) or info@pt-pro.ch, in French or English.
